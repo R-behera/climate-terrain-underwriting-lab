@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "description": "Python and JavaScript bindings for calling the Earth Engine API.",
+    "nameWithOwner": "google/earthengine-api",
+    "stargazerCount": 3279,
+    "updatedAt": "2026-04-22T19:06:13Z",
+    "url": "https://github.com/google/earthengine-api"
+  },
+  "issues": [],
+  "pull_requests": [
+    {
+      "number": 723,
+      "title": "Introduce palette.py for `ee.Palette`",
+      "url": "https://github.com/google/earthengine-api/pull/723"
+    },
+    {
+      "number": 721,
+      "title": "Add a new `dropMasked` parameter to `toArrayPerBand`.",
+      "url": "https://github.com/google/earthengine-api/pull/721"
+    },
+    {
+      "number": 720,
+      "title": "Automated Code Change",
+      "url": "https://github.com/google/earthengine-api/pull/720"
+    }
+  ]
+}
